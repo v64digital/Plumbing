@@ -1,0 +1,402 @@
+
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background: rgba(7, 22, 41, 0.75);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border-bottom: 1px solid var(--glass-edge);
+}
+
+.header-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: var(--header-h);
+  gap: var(--space-4);
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  color: var(--text-primary);
+  font-weight: 700;
+  font-size: var(--text-lg);
+  text-decoration: none;
+}
+
+.logo:hover {
+  color: white;
+}
+
+.logo-mark {
+  width: 2rem;
+  height: 2rem;
+  border-radius: var(--radius-md);
+  background: linear-gradient(
+    135deg,
+    var(--ocean-blue),
+    var(--rainbow-indigo),
+    var(--rainbow-violet)
+  );
+  box-shadow: 0 0 0 2px rgba(255, 255, 255, 0.15);
+}
+
+.desktop-nav {
+  display: none;
+}
+
+.desktop-nav ul {
+  display: flex;
+  gap: var(--space-1);
+}
+
+.desktop-nav a {
+  padding: var(--space-2) var(--space-3);
+  border-radius: var(--radius-md);
+  color: var(--text-secondary);
+  font-size: var(--text-sm);
+  font-weight: 520;
+}
+
+.desktop-nav a:hover,
+.desktop-nav a.active {
+  color: white;
+  background: var(--glass-white);
+}
+
+.header-actions {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+}
+
+.header-phone {
+  display: none;
+  align-items: center;
+  gap: var(--space-2);
+  color: var(--text-secondary);
+  font-size: var(--text-sm);
+  font-weight: 520;
+}
+
+.header-phone:hover {
+  color: var(--ocean-sky);
+}
+
+.menu-toggle {
+  display: grid;
+  place-items: center;
+  width: 2.5rem;
+  height: 2.5rem;
+  background: var(--glass-white);
+  border: 1px solid var(--glass-edge);
+  border-radius: var(--radius-md);
+  color: var(--text-primary);
+}
+
+.mobile-drawer {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  right: 0;
+  background: rgba(8, 29, 53, 0.97);
+  backdrop-filter: blur(20px);
+  border-bottom: 1px solid var(--glass-edge);
+  padding: var(--space-4) var(--content-pad) var(--space-6);
+  z-index: 99;
+}
+
+.mobile-drawer ul {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-1);
+}
+
+.mobile-drawer a {
+  display: block;
+  padding: var(--space-3) var(--space-4);
+  border-radius: var(--radius-md);
+  color: var(--text-primary);
+  font-weight: 520;
+}
+
+.mobile-drawer a:hover {
+  background: var(--glass-white);
+}
+
+.drawer-backdrop {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.4);
+  z-index: 90;
+}
+
+@media (min-width: 900px) {
+  .desktop-nav {
+    display: block;
+  }
+  .menu-toggle {
+    display: none;
+  }
+  .header-phone {
+    display: flex;
+  }
+  .header-cta {
+    display: inline-flex;
+  }
+}
+
+@media (max-width: 899px) {
+  .header-cta {
+    display: none;
+  }
+}
+
+
+.site-footer {
+  margin-top: var(--space-16);
+  background: rgba(5, 15, 30, 0.6);
+  border-top: 1px solid var(--glass-edge);
+}
+
+.footer-inner {
+  padding-block: var(--space-12) var(--space-8);
+}
+
+.footer-grid {
+  display: grid;
+  gap: var(--space-10);
+  grid-template-columns: 1fr;
+  margin-bottom: var(--space-10);
+}
+
+@media (min-width: 768px) {
+  .footer-grid {
+    grid-template-columns: 1.4fr 1fr 1fr;
+  }
+}
+
+.footer-tagline {
+  margin-top: var(--space-3);
+  font-size: var(--text-sm);
+  max-width: 28ch;
+}
+
+.footer-contact {
+  margin-top: var(--space-5);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+}
+
+.footer-link {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+  color: var(--text-secondary);
+  font-size: var(--text-sm);
+}
+
+.footer-link:hover {
+  color: var(--ocean-sky);
+}
+
+.footer-heading {
+  font-size: var(--text-sm);
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--text-muted);
+  margin-bottom: var(--space-4);
+}
+
+.footer-nav-block ul {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+}
+
+.footer-nav-block a {
+  color: var(--text-secondary);
+  font-size: var(--text-sm);
+}
+
+.footer-nav-block a:hover {
+  color: white;
+}
+
+.footer-note {
+  margin-top: var(--space-4);
+  font-size: var(--text-xs);
+  max-width: 28ch;
+}
+
+.footer-socials {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+  margin-top: var(--space-5);
+}
+
+.footer-socials a {
+  display: inline-grid;
+  place-items: center;
+  width: 2.1rem;
+  height: 2.1rem;
+  border-radius: 0.5rem;
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid var(--glass-edge);
+  transition: transform 0.15s ease, background 0.15s ease;
+}
+
+.footer-socials a:hover {
+  transform: translateY(-2px);
+  background: rgba(255, 255, 255, 0.14);
+}
+
+.footer-developer {
+  margin-top: var(--space-8);
+  padding: var(--space-6);
+  border-radius: var(--radius-lg);
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid var(--glass-edge);
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.35rem 0.75rem;
+  font-size: var(--text-sm);
+}
+
+.developer-logo {
+  display: block;
+  width: min(13rem, 100%);
+  aspect-ratio: 16 / 9;
+  height: auto;
+  object-fit: contain;
+  object-position: left center;
+  margin-bottom: 0.5rem;
+  background: #fff;
+  border-radius: 0.5rem;
+  padding: 0.35rem;
+}
+
+.footer-developer-label {
+  color: var(--text-muted);
+}
+
+.footer-developer-name,
+.footer-developer-domain {
+  color: var(--text-secondary);
+  text-decoration: none;
+}
+
+.footer-developer-name:hover,
+.footer-developer-domain:hover {
+  color: var(--ocean-sky);
+}
+
+.footer-bottom {
+  padding-top: var(--space-6);
+  border-top: 1px solid var(--glass-edge);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+  font-size: var(--text-xs);
+  color: var(--text-muted);
+}
+
+
+.mobile-dock {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  z-index: 80;
+  padding: var(--space-2) var(--space-3) calc(var(--space-2) + env(safe-area-inset-bottom, 0px));
+  background: rgba(7, 22, 41, 0.88);
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+  border-top: 1px solid var(--glass-edge);
+}
+
+.dock-list {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-around;
+  max-width: 32rem;
+  margin-inline: auto;
+  list-style: none;
+}
+
+.dock-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.2rem;
+  padding: var(--space-2) var(--space-1);
+  color: var(--text-muted);
+  font-size: 0.65rem;
+  font-weight: 520;
+  text-decoration: none;
+  min-width: 3.5rem;
+  border-radius: var(--radius-md);
+  transition: color var(--duration-fast);
+}
+
+.dock-item:hover,
+.dock-item.active {
+  color: var(--ocean-sky);
+}
+
+.dock-icon {
+  display: grid;
+  place-items: center;
+  width: 2.25rem;
+  height: 2.25rem;
+  border-radius: var(--radius-full);
+  background: transparent;
+}
+
+.dock-icon.center {
+  width: 2.75rem;
+  height: 2.75rem;
+  background: linear-gradient(135deg, var(--ocean-blue), var(--rainbow-indigo));
+  color: white;
+  box-shadow: 0 4px 16px rgba(18, 102, 197, 0.4);
+  margin-bottom: 0.15rem;
+}
+
+.dock-center .dock-item {
+  color: var(--text-primary);
+}
+
+.dock-label {
+  line-height: 1.1;
+  text-align: center;
+}
+
+@media (min-width: 768px) {
+  .mobile-dock {
+    display: none;
+  }
+}
+
+
+.main-content {
+  min-height: 60vh;
+}
+
+.mobile-dock{--dock-accent:var(--ocean-blue);--dock-accent-2:var(--rainbow-violet)}
+.mobile-dock .dock-svg{flex:none}
+.mobile-dock .dock-svg--phone,.mobile-dock .dock-svg--call{color:#16A34A}
+.mobile-dock .dock-svg--whatsapp{color:#25D366}
+.mobile-dock .dock-svg--email,.mobile-dock .dock-svg--contact{color:#0A66C2}
+.mobile-dock .dock-svg--instagram{color:#E4405F}
+.mobile-dock .dock-svg--services,.mobile-dock .dock-svg--quote,.mobile-dock .dock-svg--estimate{color:var(--dock-accent)}
+.mobile-dock .dock-svg--home,.mobile-dock .dock-svg--tiles,.mobile-dock .dock-svg--tree,.mobile-dock .dock-svg--utensils,.mobile-dock .dock-svg--sparkles{color:var(--dock-accent-2)}
+.mobile-dock .dock-home-icon .dock-svg--home,.mobile-dock .mobile-dock__icon-wrap .dock-svg--home,.mobile-dock .dock-icon.center .dock-svg--home{color:#fff}
+
+.logo-mark{background:#fff;overflow:hidden;flex:none}
+.logo-mark img{width:100%;height:100%;object-fit:cover;display:block}

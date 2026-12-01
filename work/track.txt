@@ -1,0 +1,159 @@
+﻿OCEANIC PLUMBING â€” PROJECT TRACKER
+Project root: C:\Plumber\
+Work folder: C:\Plumber\work\
+Website: Oceanic Plumbing
+Reference architecture: https://atlanticplumbing.co.uk/
+Preferred glass/CSS reference: https://lovable.dev/templates/websites/landing-page/revio-landing-page
+
+USAGE
+Save as C:\Plumber\work\track.txt beside build.txt. User creates work folder manually. Coding AI updates checkboxes only after actual completion. Use [!] for blockers. Do not mark owner items complete without confirmation.
+
+A. PROJECT SETUP / SAFETY
+[x] Confirm C:\Plumber\
+[x] Confirm user-created C:\Plumber\work\
+[x] Inspect Vite React + TypeScript starter
+[x] Inspect package.json and existing scripts
+[x] Inspect source tree before editing
+[x] Preserve starter configuration
+[x] Use existing dependencies only
+[x] No npm install / npm ci / yarn / pnpm
+[x] node_modules unchanged
+[x] Source stays outside work folder
+[x] Frontend-only confirmed
+[x] No backend/database/API/auth without approval
+[x] Direct route refresh tested (History API; static host needs rewrite to index.html)
+
+B. VERIFIED CONTACT
+[x] Website name: Oceanic Plumbing
+[x] Phone: +1 825-394-2382
+[x] Phone href: tel:+18253942382
+[x] WhatsApp: +1 825-394-2382
+[x] WhatsApp URL: https://wa.me/2348071038973
+[x] Central typed business config created
+[x] Header/footer/contact/service links use central config
+[x] No Atlantic contact details copied
+[x] No invented email or mailto
+
+OWNER DETAILS REQUIRED
+[ ] Business email
+[ ] Physical address
+[ ] Country/legal entity
+[ ] Service areas/cities/postcodes
+[ ] Social URLs
+[ ] Opening hours
+[ ] Emergency availability and hours
+[ ] Actual services offered
+[ ] Company history/founding year
+[ ] Team names/photos
+[ ] Qualifications/licences/certifications/insurance
+[ ] Warranty/guarantee policy
+[ ] Pricing/call-out/quote policy
+[ ] Response-time expectations
+
+C. REFERENCE / ORIGINALITY
+[x] Review Atlantic architecture at https://atlanticplumbing.co.uk/
+[x] Use service categories as inspiration only
+[x] No copied Atlantic text
+[x] No copied Atlantic images/assets
+[x] No copied Atlantic staff/reviews/claims
+[x] No copied Atlantic phone/email/address/WhatsApp
+[x] Review Lovable Revio: https://lovable.dev/templates/websites/landing-page/revio-landing-page
+[x] Apply glass/CSS/interaction ideas only
+[x] No copied fintech identity or irrelevant app features
+
+D. RAINBOW GLASS DESIGN
+[x] Red accent present
+[x] Orange accent present
+[x] Yellow highlight present
+[x] Green accent present
+[x] Blue primary plumbing identity
+[x] Indigo depth accent
+[x] Violet spectral accent
+[x] All-glass visual language
+[x] Readable glass fallback
+[x] prefers-reduced-motion
+[x] Focus-visible states
+[x] Design tokens / CSS variables
+
+E. ICONS
+[x] SVG-only icons
+[x] Central Icon component + registry
+[x] Icon source URLs documented (8 sources)
+[x] Semantic icons for dock and services
+[x] Accessible labels on icon-only controls
+[x] No emoji icons
+[x] No runtime hotlink of third-party icons
+
+F. ROUTING / PAGES
+[x] Home /
+[x] About /about
+[x] Services /services
+[x] Service detail /services/:slug
+[x] Projects /projects
+[x] Process /process
+[x] FAQs /faqs
+[x] Areas /areas (hidden content until confirmed)
+[x] Blog /blog (template empty state)
+[x] Contact /contact
+[x] Request quote /request-quote
+[x] Privacy /privacy
+[x] Terms /terms
+[x] 404 *
+
+G. MOBILE DOCK
+[x] Five actions exact order: Quote, Call, Home, Services, WhatsApp
+[x] Home centered
+[x] SVG icons + labels
+[x] Safe-area aware
+[x] Page bottom padding
+[x] Hidden on desktop (â‰¥768px)
+
+H. QUOTE WIZARD
+[x] Multi-step (category, details, timing, contact, review)
+[x] Validation
+[x] Honest handoff (WhatsApp / phone â€” no fake success)
+[x] No backend submission claim
+
+I. SERVICES MODEL
+[x] Configurable enabled flags
+[x] Gas/boiler/unvented gated (disabled)
+[x] Drainage/bathrooms/specialist disabled until confirmed
+[x] General plumbing sample services enabled for structure demo
+
+J. SEO / A11Y
+[x] Unique titles per route
+[x] Meta description
+[x] Open Graph placeholders
+[x] Skip link
+[x] Semantic headings
+[x] Keyboard navigation
+[x] Visible focus
+[x] Reduced motion support
+
+K. FORMS / LEGAL
+[x] Privacy template marked for review
+[x] Terms template marked for review
+[x] No invented legal entity
+
+L. IMPLEMENTATION REPORT
+[x] Routes listed
+[x] Components listed
+[x] Enabled/hidden services listed
+[x] Dock order verified in code
+[x] Quote handoff honest
+[x] Owner details outstanding listed
+[x] Limitations listed
+[x] No package install
+[x] node_modules unchanged
+
+ICON SOURCE URLS
+Iconify https://iconify.design
+Lucide https://lucide.dev/icons/
+Tabler https://tabler.io/icons
+Heroicons https://heroicons.com
+SVG Repo https://www.svgrepo.com
+Phosphor https://phosphoricons.com
+Bootstrap Icons https://icons.getbootstrap.com/
+Google Material Symbols https://fonts.google.com/icons
+
+END OF TRACKER

@@ -1,0 +1,545 @@
+﻿OCEANIC PLUMBING â€” MASTER WEBSITE BUILD PROMPT
+Project root: C:\Plumber\
+Work folder: C:\Plumber\work\
+Website name: Oceanic Plumbing
+Reference architecture: https://atlanticplumbing.co.uk/
+Preferred glass/CSS/interaction reference: https://lovable.dev/templates/websites/landing-page/revio-landing-page
+
+PHONE + WHATSAPP
+Display: +1 825-394-2382
+Telephone: tel:+18253942382
+WhatsApp: https://wa.me/2348071038973
+Both actions use the same number. Centralise these values in one typed configuration module.
+
+============================================================
+1. ROLE AND DELIVERABLE
+============================================================
+Act as a senior product designer, UX architect, React/TypeScript engineer, CSS specialist, accessibility engineer, SEO specialist and QA lead. Build a complete, polished, responsive, multi-page frontend website for Oceanic Plumbing. This is a substantial business website, not a single landing page or static mock-up. Implement the pages, routes, reusable components, navigation, content models, interactions, forms, SEO, accessibility and QA described below.
+
+Use Atlantic Plumbing only as a reference for information architecture and plumbing service scope. Do not copy its company name, logo, wording, images, employees, testimonials, ratings, credentials, claims, contact details, legal details or locations.
+
+Use the Lovable Revio landing page as the user's preferred visual/interaction inspiration for premium glass surfaces, modern CSS, layout rhythm, typography, section composition, responsive behavior, transitions and micro-interactions. Translate relevant ideas into a plumbing website. Do not copy its fintech identity, text, images, graphics, dashboard, authentication, SaaS pricing or irrelevant technology.
+
+Do the implementation, not merely a plan. Do not stop after the homepage.
+
+============================================================
+2. PROJECT / TECHNICAL RULES
+============================================================
+Use the existing Vite starter: React + TypeScript + Vite.
+The user manually creates C:\Plumber\work\. Do not assume it exists.
+build.txt and track.txt go in C:\Plumber\work\. Keep application source in the normal project structure, not inside work\.
+
+STRICT:
+- Frontend-only unless the owner separately requests a backend.
+- Do not run npm install, npm ci, yarn install, pnpm install or any package installation.
+- Do not modify, delete, replace or regenerate node_modules.
+- Inspect package.json and use existing dependencies/scripts only.
+- No Express, database, API, CMS, authentication, cloud storage or payment integration.
+- Use an existing router if installed; otherwise implement a small typed routing solution without installing packages.
+- Preserve useful starter configuration.
+- Verify direct route refresh and document any static-host rewrite requirement.
+- Never claim a form was sent/stored/delivered unless a real integration exists.
+
+Before editing, inspect the starter files, package.json, scripts, dependencies and source structure.
+
+============================================================
+3. VERIFIED BUSINESS DATA / DO NOT INVENT FACTS
+============================================================
+Confirmed:
+- Public name: Oceanic Plumbing
+- Phone: +1 825-394-2382
+- Phone href: tel:+18253942382
+- WhatsApp: +1 825-394-2382
+- WhatsApp href: https://wa.me/2348071038973
+
+Not supplied; leave empty/unconfigured and hide public fields until confirmed:
+- Business email
+- Physical address
+- Country/legal entity/company number/VAT number
+- Service areas, cities and postcodes
+- Social profiles
+- Opening hours
+- Emergency availability/hours
+- Company history/founding year
+- Team identities/photos
+- Experience claims
+- Qualifications, licences, certifications, Gas Safe registration, insurance, accreditations
+- Warranties/guarantees
+- Ratings, reviews and testimonials
+- Pricing, call-out fees, discounts, finance
+- Exact services offered
+- Installed brands/products
+- Response-time promises
+
+Never copy Atlantic Plumbing's contact data. Do not infer that Oceanic Plumbing is UK-based merely because the reference is a UK site.
+
+TRADE / REGULATORY SAFETY:
+Do not imply Oceanic Plumbing is qualified, licensed, certified, registered, insured or authorised for gas work, boiler work, unvented hot-water work, electrical work or other regulated work unless the owner confirms the relevant qualifications. Gas, boiler and unvented cylinder services must remain disabled/hidden until owner approval and credential confirmation. Do not write compliance claims without evidence. Do not provide hazardous DIY instructions.
+
+============================================================
+4. REFERENCE ARCHITECTURE TO ADAPT
+============================================================
+Atlantic's site structure and content themes include:
+- Home
+- About and team
+- Plumbing services
+- Gas and central heating
+- Bathrooms and wet rooms
+- Specialist trades
+- Individual service detail pages
+- Areas covered
+- Customer feedback
+- Contact and out-of-hours information
+- Legal/compliance pages
+
+Service examples found on the reference include general plumbing, repairs and installations, power flushing, hot-water cylinders, leak detection, drainage, shower pumps, water softeners, toilet plumbing, unvented cylinders, Megaflo, Vaillant uniSTOR, water tanks, InSinkErator units, heating/boiler services, bathrooms and wet rooms, property maintenance and specialist trades.
+
+Create a clearer and more comprehensive information architecture, but make every service configurable and hidden until Oceanic confirms it is offered. Do not copy reference text or assets.
+
+Improvements to include:
+- Better service grouping and discovery
+- Dedicated service detail pages
+- Quote/enquiry wizard
+- Clear contact options
+- Project portfolio and detail templates
+- Process page
+- General and service-specific FAQs
+- Blog/insights templates
+- Areas-served template hidden until verified
+- Mobile navigation and five-action dock
+- Accessible interaction patterns
+- Premium rainbow-glass design
+- Honest empty states and content placeholders
+- Strong SEO/performance/accessibility
+
+============================================================
+5. DESIGN SYSTEM â€” ALL SEVEN RAINBOW COLOURS, ALL GLASS
+============================================================
+Use all traditional rainbow colours across the overall visual system:
+1 Red
+2 Orange
+3 Yellow
+4 Green
+5 Blue
+6 Indigo
+7 Violet
+
+Roles:
+- Red: limited attention/urgent accent.
+- Orange: warm highlight/action accent.
+- Yellow: soft illumination/highlight.
+- Green: positive/fresh accent.
+- Blue: primary plumbing identity and primary CTA.
+- Indigo: depth, navigation and premium surfaces.
+- Violet: secondary spectral accent and gradient detail.
+
+The website must be ALL GLASS in its visual language: translucent panels, glass cards, blurred layered surfaces, spectral edge highlights, subtle reflections, refined depth and soft shadows. All text and controls must remain readable. Use rainbow colour elegantly, not childish stripes, chaotic gradients, or neon overload. Blue remains the main brand anchor while all seven colours visibly contribute to the system.
+
+Suggested tokens (adjust with design judgment):
+--ocean-ink:#071629; --ocean-navy:#081D35; --ocean-blue:#1266C5; --ocean-sky:#71C8F5;
+--rainbow-red:#EF4444; --rainbow-orange:#F97316; --rainbow-yellow:#FACC15;
+--rainbow-green:#22C55E; --rainbow-blue:#3B82F6; --rainbow-indigo:#4F46E5; --rainbow-violet:#8B5CF6;
+--glass-white:rgba(255,255,255,.14); --glass-strong:rgba(255,255,255,.24);
+--glass-edge:rgba(255,255,255,.34); --glass-shadow:0 18px 60px rgba(5,20,42,.18).
+
+CSS expectations:
+- CSS custom properties and coherent design tokens.
+- Fluid typography with clamp().
+- Responsive grid/flex layouts.
+- Container queries where useful with fallback.
+- backdrop-filter and -webkit-backdrop-filter with readable fallback.
+- Layered gradients and subtle prismatic highlights.
+- Pseudo-elements for controlled glass edge reflections.
+- Logical properties where useful.
+- Consistent spacing, radius, shadow and transition tokens.
+- Focus-visible states.
+- prefers-reduced-motion support.
+- Stable image aspect ratios and no layout shift.
+- Avoid expensive blur on every element.
+- Avoid global CSS sprawl and duplicated styles.
+
+Use refined typography, spacious layouts, strong heading hierarchy, readable body copy, clear CTAs and consistent section rhythm. Add restrained motion only; no scroll hijacking or essential content hidden behind animation. Respect reduced motion.
+
+============================================================
+6. LOVABLE REVIO REFERENCE
+============================================================
+Preferred reference: https://lovable.dev/templates/websites/landing-page/revio-landing-page
+Keep using this as the user's preferred glass/CSS/interaction reference for future website projects unless the user gives another reference.
+
+Apply relevant principles:
+- Premium glass surfaces
+- Layered depth and lighting
+- Clear landing-page composition
+- Consistent CSS variables
+- Strong hero and section hierarchy
+- Modern typography and spacing
+- Responsive grid behavior
+- Polished hover/focus/micro-interactions
+- Smooth but restrained transitions
+
+Do not import or recreate its SaaS/fintech brand, pricing tiers, dashboard, CMS, auth, backend or tech stack. Do not add Supabase, TanStack, Tiptap, Recharts, Lottie or other dependencies unless already present and genuinely required; this build is frontend-only.
+
+============================================================
+7. ALL APPROVED ICON / SVG SOURCES
+============================================================
+Preferred: Iconify. Alternatives:
+1. Iconify â€” https://iconify.design
+2. Lucide â€” https://lucide.dev/icons/
+3. Tabler â€” https://tabler.io/icons
+4. Heroicons â€” https://heroicons.com
+5. SVG Repo â€” https://www.svgrepo.com
+6. Phosphor â€” https://phosphoricons.com
+7. Bootstrap Icons â€” https://icons.getbootstrap.com/
+8. Google Material Symbols â€” https://fonts.google.com/icons
+
+All website icons must be SVG. Discover from Iconify first, alternatives second. Store SVG locally or inline; never hotlink third-party icons at runtime. Create a central typed icon registry/component and an icon manifest. Choose icons by semantic meaning: water, tap, pipe, wrench, shower, bath, radiator, drain, phone, WhatsApp, home, services, quote, contact, menu, close, chevron, location, calendar, emergency, etc. Use consistent viewBox/size/stroke. No emoji icons. Add accessible labels to icon-only controls; hide decorative icons from assistive technology. Sanitize SVG; no scripts, event handlers or unsafe external references.
+
+============================================================
+8. IMAGES / USER-SUPPLIED ASSETS ONLY
+============================================================
+The user supplies/generates all real images. Do not generate images, download stock, copy Atlantic/Lovable images, hotlink external images, or invent project/team/customer photography.
+
+Create:
+- Local image manifest with filename, intended route, subject, aspect ratio and alt-text guidance.
+- CSS/SVG image placeholders.
+- Missing-image fallback.
+- Local paths such as /images/hero/oceanic-plumbing-hero.webp.
+- Correct aspect ratios and lazy loading.
+- Alt text based on actual supplied image content.
+
+Suggested placeholders: hero technician/plumbing setting, general plumbing, drainage, bathrooms, heating only if enabled, project gallery, team. No fake before/after pair; implement component but show only when real paired images supplied.
+
+============================================================
+9. FULL ROUTE MAP
+============================================================
+CORE:
+1 / â€” Home
+2 /about â€” About
+3 /services â€” Services overview
+4 /projects â€” Projects/gallery
+5 /process â€” How it works
+6 /faqs â€” FAQs
+7 /areas â€” Areas served (hide until locations confirmed)
+8 /blog â€” Insights listing
+9 /contact â€” Contact
+10 /request-quote â€” Quote/enquiry wizard
+11 /privacy â€” Privacy template
+12 /terms â€” Terms template
+13 /cookies â€” Cookie policy only if needed
+14 * â€” Custom 404
+
+PROPOSED SERVICE DETAIL ROUTES â€” ALL HIDDEN UNTIL CONFIRMED:
+
+GENERAL PLUMBING
+/services/general-plumbing
+/services/plumbing-repairs
+/services/plumbing-installations
+/services/leak-detection
+/services/pipework-repairs
+/services/tap-and-sink-repairs
+/services/toilet-repairs-installation
+/services/shower-repairs
+/services/shower-pump-installation
+/services/water-pressure
+/services/water-softeners
+/services/water-tank-installation
+
+DRAINAGE
+/services/drainage
+/services/drain-unblocking
+/services/cctv-drain-surveys
+/services/drain-repairs
+/services/drain-relining
+/services/drain-installation
+
+HEATING / HOT WATER â€” CREDENTIAL GATE
+/services/central-heating
+/services/radiator-repairs
+/services/radiator-installation
+/services/power-flushing
+/services/hot-water-cylinders
+/services/unvented-hot-water-cylinders
+/services/boiler-services
+/services/boiler-installation
+/services/boiler-repairs
+/services/megaflo-systems
+
+BATHROOMS / WET ROOMS
+/services/bathroom-plumbing
+/services/bathroom-installations
+/services/wet-rooms
+/services/shower-installations
+/services/bath-installations
+/services/bathroom-repairs
+
+SPECIALIST / PROPERTY
+/services/insinkerator-installation
+/services/underfloor-heating
+/services/property-maintenance
+/services/emergency-plumbing
+
+Every service data record must include slug, title, category, short/full description, icon key, enabled, ownerConfirmed, qualificationRequired, qualificationConfirmed, SEO title/description, FAQs, related slugs and image paths. Public service cards, pages and mega menu must require enabled AND ownerConfirmed; qualification-required services additionally require qualificationConfirmed. Emergency service stays hidden until hours/availability are confirmed.
+
+============================================================
+10. GLOBAL HEADER / FOOTER
+============================================================
+Desktop header:
+- Oceanic Plumbing wordmark text (do not invent a logo graphic)
+- Home, About, Services mega menu, Projects, Process, FAQs, Contact
+- Request a Quote CTA
+- Phone action
+
+Mega menu groups:
+- Plumbing
+- Drainage
+- Heating & Hot Water
+- Bathrooms & Wet Rooms
+- Specialist Services
+Show only confirmed services. Include View All Services. Use glass panel, accessible keyboard navigation, Escape-to-close and correct focus behavior; never rely on hover alone.
+
+Mobile header:
+- Brand and menu toggle
+- Accessible drawer/panel
+- Close on route change and Escape
+- Sensible focus management and touch targets
+
+Footer:
+- Oceanic Plumbing brand name
+- Concise factual statement without unverified claims
+- Main links and confirmed service links
+- Phone and WhatsApp
+- Email uses info@v64digital.com; address/social only when owner supplies them
+- Privacy/terms links
+- Dynamic copyright year
+- No dead links or fake social icons
+
+============================================================
+11. REQUIRED FIVE-ICON MOBILE BOTTOM NAVIGATION DOCK
+============================================================
+User explicitly requires five footer navigation icons. Implement a fixed mobile glass dock with exactly FIVE SVG icon actions in this exact standard order:
+1. Get a Quote â€” /request-quote
+2. Call â€” tel:+18253942382
+3. Home â€” /
+4. Services â€” /services
+5. WhatsApp â€” https://wa.me/2348071038973
+
+Home is the centered action. Use semantically correct SVG icons, accessible names and visible labels where layout permits. Premium rainbow glass; do not make a cluttered rainbow button strip. Respect safe-area insets, add page bottom padding, and ensure dock never covers content, form controls, cookie controls or footer links. On desktop hide it or provide a suitable quick-action alternative. Test narrow widths.
+
+============================================================
+12. HOMEPAGE
+============================================================
+Create a high-impact homepage in this order:
+1. Rainbow glass header.
+2. Hero with Oceanic Plumbing headline, concise plumbing-focused copy, primary Request a Quote CTA, secondary Explore Services CTA, phone/WhatsApp quick actions, large image placeholder and layered spectral glass.
+3. Service category cards: General Plumbing, Drainage, Heating & Hot Water, Bathrooms & Wet Rooms, Specialist Services. Only confirmed services appear.
+4. About preview with owner-approved intro only.
+5. Why Oceanic Plumbing: draft values such as clear communication/careful work may be proposed but require owner approval; no factual promises without confirmation.
+6. Featured confirmed services.
+7. Projects/recent work using real owner images only; otherwise refined coming-soon state.
+8. Process preview: enquiry, understand issue, discuss options, arrange work, complete/review. Mark as proposed until approved.
+9. Testimonials hidden until authentic, permissioned content is supplied.
+10. FAQ preview.
+11. Strong final quote CTA with phone/WhatsApp.
+12. Footer.
+
+Never invent stats, review stars, customer logos, awards, years of experience, certifications, response times or trust badges.
+
+============================================================
+13. ABOUT PAGE
+============================================================
+Hero, company introduction, story placeholder, values/approach, workmanship and communication philosophy (draft awaiting approval), team section only with real names/photos, credentials only if verified, project highlights only if real, CTA. Do not copy Atlantic's company history or staff biographies.
+
+============================================================
+14. SERVICE OVERVIEW AND DETAIL PAGES
+============================================================
+Overview includes category grouping, optional search/filter, cards with SVG icons and clear descriptions, only confirmed services, and quote CTA.
+
+Each service detail page:
+- Unique title and meta description
+- Service-specific hero and intro
+- Common issue/project context
+- What the service may include
+- Assessment/preparation
+- Options and considerations
+- Process
+- FAQs
+- Related confirmed services
+- Image placeholder
+- Quote CTA, phone and WhatsApp actions
+
+Write distinct useful content, not duplicated filler. Mark service claims and technical details for owner review. Do not claim compliance, certifications, engineering capabilities, permits, or guarantees without proof. Gas/boiler/unvented services must be hidden until credentials confirmed. Do not provide hazardous DIY instructions.
+
+============================================================
+15. PROJECTS / GALLERY
+============================================================
+Create project listing with responsive grid, filters, cards, detail template /projects/[slug], gallery lightbox if implemented, related services and quote CTA. Only owner-supplied real work. Never invent customer names, locations, dates, budgets, brands, materials, outcomes or results. Empty state if no projects supplied.
+
+Before/after slider: build reusable component, use genuine paired images only, provide keyboard-accessible range input, accessible labels and side-by-side fallback. Never pair unrelated photos.
+
+============================================================
+16. QUOTE / ENQUIRY JOURNEY
+============================================================
+Build accessible multi-step wizard:
+1 Service category
+2 Issue/project details
+3 Timing/urgency
+4 Contact details
+5 Review and handoff
+
+Fields:
+- Category and specific confirmed service
+- Description
+- Timing/urgency (do not promise emergency response)
+- Name
+- Phone
+- Email (optional unless owner requires)
+- Postcode/location (optional, not a service-area promise)
+- Preferred contact method
+- Consent checkbox
+
+No backend exists. Do not show fake successful submission. Validate client-side, preserve data between steps, show accessible progress and errors, provide review before handoff. WhatsApp handoff may prefill only reviewed user-entered details; encode safely with encodeURIComponent and explain user must press Send in WhatsApp. Provide copy enquiry summary. Email handoff uses info@v64digital.com only. Do not invent another email. Do not pretend local file upload sends files; preferably omit upload until backend exists.
+
+Contact page: phone, WhatsApp, quote CTA and honest enquiry handoff. Address, map, email, social and hours only when verified.
+
+============================================================
+17. PROCESS / FAQ / BLOG / AREAS
+============================================================
+Process page proposed steps: initial enquiry, understand issue, discuss scope/options, quote, agree scheduling, complete work, review/follow-up. Mark policy details for owner approval. No invented deposits, payment terms, call-out fees, cancellation policy, guarantees or response-time promises.
+
+FAQs: general and service-specific accessible accordions with aria-expanded/controls, keyboard support and optional filters. Potential topics: information needed, photos, services offered, service areas, emergency calls, landlords/property managers, quotes, payment methods. Policy-dependent answers remain placeholders.
+
+Blog: listing, category filters, article template, related posts, read time, sharing and SEO. No fake published articles, authors, dates or professional credentials. Keep drafts unpublished. No dangerous DIY advice; direct gas/electrical/regulated work to appropriately qualified professionals.
+
+Areas page and location templates must be hidden until real service locations are supplied. Do not copy Atlantic's London areas or create fake local SEO pages.
+
+============================================================
+18. LEGAL / PRIVACY
+============================================================
+Create Privacy, Terms and Cookie templates only as needed. Mark for owner/legal review. Do not invent legal entity, registration, address, jurisdiction, data controller, retention, processors, cookies, payment provider or contract terms. No legal compliance claim. Do not add analytics/tracking by default; no fake cookie banner if no non-essential cookies are used.
+
+============================================================
+19. SEO / STRUCTURED DATA
+============================================================
+Unique title/description per route, canonical URL placeholder, Open Graph, semantic headings, breadcrumbs, internal links, sitemap/robots guidance, descriptive alt text for supplied images and clean slugs. No keyword stuffing.
+
+Use LocalBusiness/Plumber schema only when real location and business details are verified. Use confirmed business name/phone only; do not invent address, geo, hours, service areas, price range, reviews, ratings or social URLs. No fake Review/AggregateRating schema. No credential schema without proof.
+
+============================================================
+20. ACCESSIBILITY / RESPONSIVE
+============================================================
+Aim for WCAG 2.2 AA:
+- Semantic landmarks, skip link, logical headings
+- Keyboard-accessible desktop/mobile navigation
+- Visible focus, adequate contrast on rainbow glass
+- Accessible form labels, descriptions and errors
+- Accessible progress indicator, accordions, dialogs/lightbox and slider
+- Escape close, focus management
+- Reduced motion
+- Adequate touch targets
+- No colour-only state communication
+- Accessible names for icon-only buttons
+
+Test widths: 320, 360, 375, 390, 430, 768, 1024, 1280, 1440, 1920px. No horizontal overflow. Ensure dock fits and does not obscure content. Forms and menu must work on small screens. Reduce visual effects where needed for performance/readability.
+
+============================================================
+21. CODE ARCHITECTURE (ADAPT TO EXISTING STARTER)
+============================================================
+Suggested:
+src/app (App, routes)
+src/components/layout (header, desktop nav, mega menu, mobile drawer, mobile dock, footer, breadcrumbs)
+src/components/ui (Button, GlassPanel, SectionHeading, Icon, Accordion, Modal, FormField, EmptyState)
+src/components/cards (ServiceCard, ProjectCard, ArticleCard)
+src/components/forms (QuoteWizard and steps)
+src/components/gallery (ProjectGallery, BeforeAfterSlider)
+src/pages (Home, About, Services, ServiceDetail, Projects, ProjectDetail, Process, Areas, FAQs, Blog, BlogArticle, Contact, Quote, Privacy, Terms, Cookies, NotFound)
+src/config (business, navigation, services)
+src/data (projects, faqs, articles)
+src/styles (tokens, global, glass, layout, components, pages)
+src/assets/icons and images
+src/utils (contactLinks, validation, SEO)
+
+Do not create unused files. Use typed data and focused components. Avoid monolithic components and duplicated markup.
+
+============================================================
+22. PERFORMANCE / QUALITY
+============================================================
+- Existing dependencies only; no installs.
+- Typed components and content models; avoid any.
+- Lazy-load noncritical images.
+- Prevent layout shift.
+- Avoid huge blur layers and excessive animation.
+- Local assets only.
+- Clean console and TypeScript.
+- Correct React keys and button types.
+- Predictable form state.
+- No dead code or unused imports.
+- Safe rel attributes for external links opened in new tabs.
+- Respect existing Vite scripts.
+
+============================================================
+23. FINAL QA
+============================================================
+Before completion:
+- Run existing build script if available.
+- Run existing lint/type-check scripts if available.
+- Do not install missing packages or alter node_modules.
+- Fix TypeScript errors, console warnings/errors.
+- Verify all routes and direct refresh.
+- Verify internal links.
+- Verify phone and WhatsApp links.
+- Verify no fake email/address/social links.
+- Verify unconfirmed services hidden.
+- Verify gas/boiler/unvented qualification gate.
+- Verify exact dock order: Get a Quote, Call, Home, Services, WhatsApp; Home centered.
+- Verify five SVG icons and accessible labels.
+- Verify keyboard menus and focus.
+- Verify quote wizard validation and honest handoff.
+- Verify no fake submission success.
+- Verify image placeholders/fallbacks.
+- Verify no copied competitor/template assets or text.
+- Verify all seven rainbow colours appear in the overall design.
+- Verify readable glass fallback and contrast.
+- Verify reduced motion.
+- Verify all target widths and no horizontal overflow.
+- Verify legal templates are marked for review.
+
+Produce implementation report listing routes, components, enabled/hidden services, dock test, quote handoff test, accessibility, responsive tests, build/lint/type-check, owner details required and limitations.
+
+============================================================
+24. OWNER CONFIRMATION ITEMS
+============================================================
+Keep building while marking these for the owner:
+1 Business email
+2 Physical address
+3 Country/legal entity details
+4 Service areas
+5 Social URLs
+6 Actual services offered
+7 Whether drainage is offered
+8 Whether heating/boiler services are offered
+9 Gas Safe/other qualifications if relevant
+10 Emergency availability/hours
+11 Opening hours
+12 Business story/founding year
+13 Team details/photos
+14 Real project images/descriptions
+15 Authentic reviews with permission
+16 Pricing/call-out/estimate policy
+17 Warranty/guarantee wording
+18 Response-time expectations
+19 Legal/privacy details
+20 Whether a backend/form provider is wanted later
+
+============================================================
+25. FINAL BUILD INSTRUCTION
+============================================================
+Implement the complete Oceanic Plumbing website in the existing Vite React + TypeScript project. It must be premium, modern 2026, responsive, accessible and visually distinctive. Use all seven rainbow colours in a sophisticated all-glass design. Use Atlantic only for service architecture and Lovable Revio for glass/CSS/interaction inspiration. Include all routes, dedicated service templates, five SVG mobile dock actions, contact configuration, all eight icon source URLs, local image placeholders, SEO, honest frontend forms and QA.
+
+Do not merely describe the work. Build it.
+Do not install packages.
+Do not modify node_modules.
+Do not invent business facts.
+Do not copy reference content or assets.
+Do not omit the five-icon dock, WhatsApp, icon URLs, owner confirmation list or track updates.
+
+END OF BUILD PROMPT

@@ -1,0 +1,106 @@
+﻿OCEANIC PLUMBING â€” IMPLEMENTATION REPORT
+Date: 2026-11-11
+
+ROUTES
+/ â€” Home
+/about â€” About
+/services â€” Services overview
+/services/:slug â€” Service detail (enabled services only)
+/projects â€” Projects (empty state)
+/process â€” Process
+/faqs â€” FAQs
+/areas â€” Areas (hidden content until confirmed)
+/blog â€” Insights (empty template)
+/contact â€” Contact
+/request-quote â€” Quote wizard
+/privacy â€” Privacy template (owner review)
+/terms â€” Terms template (owner review)
+* â€” 404
+
+COMPONENTS
+Layout: Header, Footer, MobileDock
+UI: Icon, Link, Button
+Pages: Home, About, Services, ServiceDetail, Projects, Process, FAQs, Contact, Quote, Privacy, Terms, NotFound, Areas, Blog
+Config: business.ts, services.ts, navigation.ts
+Utils: router.ts
+
+ENABLED SERVICES (demo structure; owner must confirm actual offer)
+- general-plumbing
+- plumbing-repairs
+- plumbing-installations
+- leak-detection
+- pipework-repairs
+
+HIDDEN / GATED
+- All drainage services
+- Boiler support (requiresCredentials)
+- Unvented cylinders (requiresCredentials)
+- Bathroom plumbing
+- Specialist services
+- Areas content
+- Blog articles
+- Team, reviews, pricing, credentials
+
+FIVE-ICON DOCK (exact order)
+1. Get a Quote â†’ /request-quote
+2. Call â†’ tel:+18253942382
+3. Home â†’ / (centered)
+4. Services â†’ /services
+5. WhatsApp â†’ https://wa.me/2348071038973
+
+QUOTE HANDOFF
+Multi-step wizard validates input, shows review summary, then offers:
+- Send via WhatsApp (pre-filled message)
+- Call the verified number
+No automatic submission, no fake success toast, no backend.
+
+ACCESSIBILITY
+Skip link, focus-visible, semantic HTML, ARIA where needed, reduced-motion support, accessible form labels, icon decorative handling.
+
+RESPONSIVE
+Fluid type, container padding, card grids, dock hidden â‰¥768px, tested conceptually at common widths. No horizontal overflow intended.
+
+BUILD / LINT
+Existing scripts only (vite, tsc -b, eslint). No npm install performed. node_modules not modified. TypeScript should be clean; run `npm run build` / `npm run lint` locally after installing deps on the target machine.
+
+OWNER DETAILS STILL REQUIRED
+1 Business email
+2 Physical address
+3 Country/legal entity
+4 Service areas
+5 Social URLs
+6 Actual services offered (confirm which enabled services are real)
+7 Drainage availability
+8 Heating/boiler availability + credentials
+9 Gas Safe / other qualifications
+10 Emergency availability/hours
+11 Opening hours
+12 Business story/founding year
+13 Team details/photos
+14 Real project images/descriptions
+15 Authentic reviews with permission
+16 Pricing/call-out policy
+17 Warranty wording
+18 Response-time expectations
+19 Legal/privacy final review
+20 Backend/form provider decision
+
+LIMITATIONS
+- Client-side History API router: static hosts must rewrite all paths to index.html for direct refresh.
+- No real form backend; handoff is device-side only.
+- No real images; placeholders only.
+- No invented facts, ratings, or compliance claims.
+- Glass uses backdrop-filter with solid fallback.
+- Rainbow colours used elegantly across tokens, accents, gradients and edge highlights.
+
+ICON SOURCES (documented in Icon.tsx)
+https://iconify.design
+https://lucide.dev/icons/
+https://tabler.io/icons
+https://heroicons.com
+https://www.svgrepo.com
+https://phosphoricons.com
+https://icons.getbootstrap.com/
+https://fonts.google.com/icons
+
+END OF REPORT
