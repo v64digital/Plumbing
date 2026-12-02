@@ -2,9 +2,9 @@ import { Button } from '../components/ui/Button';
 
 const projectImages = [
   { src: '/images/plumbing-installations.jpg', alt: 'Plumbing installation work' },
-  { src: '/images/plumbing-bathroom.jpg', alt: 'Bathroom plumbing work' },
+  { src: '/images/plumbing-bathroom.png', alt: 'Bathroom plumbing work' },
   { src: '/images/plumbing-pipework.png', alt: 'Pipework installation' },
-  { src: '/images/plumbing-cylinder.jpg', alt: 'Hot water cylinder work' },
+  { src: '/images/plumbing-cylinder.png', alt: 'Hot water cylinder work' },
   { src: '/images/plumbing-drain.png', alt: 'Drainage work' },
   { src: '/images/plumbing-shower.jpg', alt: 'Shower plumbing work' },
 ];

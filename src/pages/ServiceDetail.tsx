@@ -15,9 +15,9 @@ const serviceImages: Record<string, string> = {
   'leak-detection': '/images/plumbing-leak.jpg',
   'pipework-repairs': '/images/plumbing-pipework.png',
   'drain-clearance': '/images/plumbing-drain.png',
-  'boiler-support': '/images/plumbing-radiator.jpg',
-  'unvented-cylinders': '/images/plumbing-cylinder.jpg',
-  'bathroom-plumbing': '/images/plumbing-bathroom.jpg',
+  'boiler-support': '/images/plumbing-radiator.png',
+  'unvented-cylinders': '/images/plumbing-cylinder.png',
+  'bathroom-plumbing': '/images/plumbing-bathroom.png',
 };
 
 export function ServiceDetail({ slug }: Props) {

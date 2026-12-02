@@ -180,8 +180,8 @@ export function Home() {
           <div className="card-grid">
             {[
               { src: '/images/plumbing-installations.jpg', alt: 'Plumbing installations' },
-              { src: '/images/plumbing-bathroom.jpg', alt: 'Bathroom plumbing' },
-              { src: '/images/plumbing-radiator.jpg', alt: 'Radiator installation' },
+              { src: '/images/plumbing-bathroom.png', alt: 'Bathroom plumbing' },
+              { src: '/images/plumbing-radiator.png', alt: 'Radiator installation' },
             ].map((image) => (
               <div key={image.src} className="glass project-image-card">
                 <img src={image.src} alt={image.alt} loading="lazy" />
